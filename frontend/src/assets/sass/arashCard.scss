@@ -96,11 +96,11 @@
 }
 
 .card[data-state="#about"] {
-  height: 630px;
+  height: 750px;
 
   /* Targets screens narrower than 700px */
   @media (max-width: 700px) {
-    height:777px;
+    height:720px;
   }
 
   .card-main {
@@ -113,7 +113,7 @@
 }
 
 .card[data-state="#experience"] {
-  height: 520px;
+  height: 550px;
 }
 
 .card.is-active {
